@@ -5,7 +5,7 @@
   // "square": the website store (shop pages, cart, Square checkout).
   // Switching to "square" also means removing the /shop lines in public/_redirects.
   const STORE = "etsy";
-  const ETSY = "https://www.etsy.com/shop/CharterandInk";
+  const ETSY = "https://charterandink.etsy.com";
 
   const CART_KEY = "ci-cart-v1";
   const $ = (s, el = document) => el.querySelector(s);
